@@ -4,7 +4,7 @@ Junior Software Engineer • Mobile & Web Development
 
 ![Profile views](https://komarev.com/ghpvc/?username=nihel-sliti&style=flat-square)
 
-# Hi 👋, I'm Nihel
+
 
 - 📱 I build **mobile apps with Flutter / Android** and web interfaces.
 - 🧩 I work with **APIs & back-end** using Node.js / FastAPI, REST and SQL/NoSQL databases.
@@ -24,5 +24,4 @@ Junior Software Engineer • Mobile & Web Development
 </p>
 
 ## 📄 CV
-You can view my CV [here](https://github.com/nihel-sliti/nihel-sliti/blob/main/Nihel%20Naima%20sliti%20(1).pdf).
-
+You can view my CV [here]([https://github.com/nihel-sliti/nihel-sliti/blob/main/Nihel_CV_FRANCE%20(28).pdf]).
