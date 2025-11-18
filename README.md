@@ -1,13 +1,19 @@
 # Hi 👋, I'm Nihel
 
-Mobile app Developer with a knack for teaching other programming
+Junior Software Engineer • Mobile & Web Development
 
 ![Profile views](https://komarev.com/ghpvc/?username=nihel-sliti&style=flat-square)
 
-- 🌱 I’m currently learning FLUTTER Development
-- 💬 Ask me about **anything**
-- 📫 How to reach me **[slitinihel023@gmail.com](mailto:slitinihel023@gmail.com)**
-- ⚡ Fun fact **always learning**
+# Hi 👋, I'm Nihel
+
+- 📱 I build **mobile apps with Flutter / Android** and web interfaces.
+- 🧩 I work with **APIs & back-end** using Node.js / FastAPI, REST and SQL/NoSQL databases.
+- 🐳 I’m learning and using **DevOps basics**: Docker, CI/CD and cloud integration.
+- 👩‍🏫 I enjoy **teaching programming** (Python, SQL, machine learning basics) and helping beginners progress.
+- 🌱 I like experimenting with **IoT projects** (ESP32, Raspberry Pi, MQTT) and smart systems.
+- 💬 Ask me about **Flutter, APIs, Python, or how to mix IoT + software**.
+- 📫 Contact: **[slitinihel023@gmail.com](mailto:slitinihel023@gmail.com)**
+- ⚡ Fun fact: I break things just enough to learn how to fix them better.
 
 ## Connect with me:
 <p align="left">
@@ -19,3 +25,4 @@ Mobile app Developer with a knack for teaching other programming
 
 ## 📄 CV
 You can view my CV [here](https://github.com/nihel-sliti/nihel-sliti/blob/main/Nihel%20Naima%20sliti%20(1).pdf).
+
