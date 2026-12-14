@@ -30,4 +30,4 @@
 
 ## 📄 CV
 
-[Download my CV (PDF)](https://github.com/nihel-sliti/nihel-sliti/blob/main/CV_Nihel_Sliti_Data_Analyst.pdf)
+[Download my CV (PDF)](https://github.com/nihel-sliti/Nihel_Sliti_Data_Analyst.pdf)
