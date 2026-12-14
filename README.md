@@ -1,27 +1,33 @@
 # Hi 👋, I'm Nihel
 
-Junior Software Engineer • Mobile & Web Development
+**Data Analyst / Data Engineer** · GCP · BigQuery · Python · SQL · Power BI
 
-![Profile views](https://komarev.com/ghpvc/?username=nihel-sliti&style=flat-square)
+- 📊 Data apprentice at **Orange France** (Sept 2025 – Dec 2026): I build network KPI pipelines on **GCP / BigQuery** and deliver the results to business teams in **Power BI**.
+- 🛠️ Pipelines and data quality with **Python** (pandas, PySpark) and **SQL**, automated quality checks, **GitLab CI/CD** and Jira/Xray.
+- 🔍 Analysis and ML: K-means clustering on **34,000 4G cells** to flag degraded sites, classification models with scikit-learn.
+- 🤖 I use generative AI every day to build and automate.
+- 👩‍🏫 Former Python, SQL and machine learning trainer: I like explaining data to non-technical teams.
+- 🎓 Master Data Engineer (RNCP level 7), DSP Digital School of Paris · Computer engineering degree, TEK-UP.
+- 🏆 Fondation Orange – ChangeNOW prize and 1st prize at the Orange Fab Space challenge (ECOWATRE, 2023).
+- 📍 Nantes, open to the Paris area · Open to **Data Analyst / Data Engineer** opportunities.
 
+## 🧰 Tech stack
 
+**Data:** Python, SQL, pandas, PySpark, BigQuery, Power BI, Microsoft Fabric, MySQL
+**Cloud & tooling:** GCP, Azure, GitLab CI/CD, Git, Docker, Linux, Jira/Xray
+**ML:** scikit-learn, classification, clustering, NLP (Azure AI)
+**Learning:** dbt, Airflow, Databricks, Snowflake · DP-600 (Fabric Analytics Engineer) in progress
 
-- 📱 I build **mobile apps with Flutter / Android** and web interfaces.
-- 🧩 I work with **APIs & back-end** using Node.js / FastAPI, REST and SQL/NoSQL databases.
-- 🐳 I’m learning and using **DevOps basics**: Docker, CI/CD and cloud integration.
-- 👩‍🏫 I enjoy **teaching programming** (Python, SQL, machine learning basics) and helping beginners progress.
-- 🌱 I like experimenting with **IoT projects** (ESP32, Raspberry Pi, MQTT) and smart systems.
-- 💬 Ask me about **Flutter, APIs, Python, or how to mix IoT + software**.
-- 📫 Contact: **[slitinihel023@gmail.com](mailto:slitinihel023@gmail.com)**
-- ⚡ Fun fact: I break things just enough to learn how to fix them better.
+## 📫 Contact
 
-## Connect with me:
 <p align="left">
-<a href="https://linkedin.com/in/nihel-sliti-0181041a9" target="blank"><img align="center" src="https://img.icons8.com/color/48/000000/linkedin.png" alt="LinkedIn" height="30" width="30" /></a>
-<a href="https://facebook.com/nihel-sliti" target="blank"><img align="center" src="https://img.icons8.com/color/48/000000/facebook.png" alt="Facebook" height="30" width="30" /></a>
-<a href="https://www.instagram.com/nihelsliti6257" target="blank"><img align="center" src="https://img.icons8.com/color/48/000000/instagram-new.png" alt="Instagram" height="30" width="30" /></a>
-<a href="https://youtube.com/@nihelsliti9511" target="blank"><img align="center" src="https://img.icons8.com/color/48/000000/youtube-play.png" alt="YouTube" height="30" width="30" /></a>
+<a href="https://www.linkedin.com/in/nihel-sliti/" target="_blank"><img align="center" src="https://img.icons8.com/color/48/000000/linkedin.png" alt="LinkedIn" height="30" width="30" /></a>
+&nbsp;
+<a href="mailto:slitinihel023@gmail.com"><img align="center" src="https://img.icons8.com/color/48/000000/gmail-new.png" alt="Email" height="30" width="30" /></a>
+&nbsp;
+<a href="https://nihel-sliti.github.io/MonCv/" target="_blank"><img align="center" src="https://img.icons8.com/color/48/000000/domain.png" alt="Portfolio" height="30" width="30" /></a>
 </p>
 
 ## 📄 CV
-You can view my CV [here]([https://github.com/nihel-sliti/nihel-sliti/blob/main/Nihel_CV_FRANCE%20(28).pdf]).
+
+[Download my CV (PDF)](https://github.com/nihel-sliti/nihel-sliti/blob/main/CV_Nihel_Sliti_Data_Analyst.pdf)
